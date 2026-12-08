@@ -2,9 +2,53 @@
 
 This skill guides you through creating or revising a Software Management Plan (SMP) for your research software. The skill is relevant for those who already are familiar with SMPs and those who are completely new to the concept. 
 
-# Installation
+**Safety note**
 
+If your software is closed source and you do not intend to make it openly
+available, you can still use this skill to help you conceptualise and
+develop a Software Management Plan. You do not need to provide the AI
+assistant with your source code for the skill to work.
 
+The skill explicitly instructs the AI assistant **not** to request
+authentication credentials, secrets or other sensitive information that
+may be embedded in your software. Instead, it guides you through
+considerations related to identifying, protecting and managing such
+information without requiring you to disclose it.
+
+Always follow your organisation's policies regarding the use of AI
+assistants and the sharing of confidential or sensitive information.
+
+# Installation and use
+
+1. Go to the [latest release](https://github.com/apawlik/research-software-management-skill/releases/latest).
+2. Download `skill.zip` from the release assets. Do not extract the ZIP file before uploading it to your AI assistant.
+Use the `skill.zip` release asset rather than the automatically generated source code archive.
+3. Upload the ZIP file to your AI assistant's skill management interface. 
+4. Enable the skill if required.
+
+ 
+### ChatGPT
+
+1. Open **Plugins → Skills**.
+2. Select **Add → Upload from your computer**.
+3. Upload `skill.zip`.
+4. Type `@` and select the skill which should be listed in the installed/available skills.
+
+### Claude
+
+1. Open **Customize → Skills**.
+2. Select **+ → Create skill → Upload a skill**.
+3. Upload `skill.zip` and enable the skill.
+4. Type `/` and select the skill which should be listed in the installed/available skills.
+
+Start a new conversation and ask your AI assistant to help you develop a Software Management Plan (SMP).
+> Help me develop a Software Management Plan for my research software project.
+
+More info:
+[Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
+[Use Skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+The skill can also be used with other AI assistants supporting the [Agent Skills specification](https://agentskills.io/). Follow the platform-specific instructions for installing custom skills.
 
 # References
 
