@@ -21,10 +21,12 @@ assistants and the sharing of confidential or sensitive information.
 # Installation and use
 
 1. Go to the [latest release](https://github.com/apawlik/research-software-management-skill/releases/latest).
-2. Download `skill.zip` from the release assets. Do not extract the ZIP file before uploading it to your AI assistant.
-Use the `skill.zip` release asset rather than the automatically generated source code archive.
-3. Upload the ZIP file to your AI assistant's skill management interface. 
-4. Enable the skill if required.
+2. Download `skill.zip` from the release assets.
+
+**Important**: Do not extract the ZIP file before uploading it to your AI assistant. Use the `skill.zip` release asset rather than the automatically generated source code archive.
+
+4. Upload the ZIP file to your AI assistant's skill management interface. 
+5. Enable the skill if required.
 
  
 ### ChatGPT
